@@ -1,0 +1,17 @@
+{
+  "name": "ops-linux-oom-cpu-troubleshooting",
+  "displayName": "Chẩn đoán và xử lý nhanh sự cố máy chủ Linux hết RAM (OOM) hoặc treo CPU",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-linux-oom-cpu-troubleshooting",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chẩn đoán và xử lý nhanh sự cố máy chủ Linux hết RAM (OOM) hoặc treo CPU - xử lý sự cố (Incident Triage) từng bước khi VPS Linux bị chậm bất thường | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-linux-oom-cpu-troubleshooting cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-linux-oom-cpu-troubleshooting"
+  ]
+}
